@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kaviya M — Software / Application Developer</title>
+  <meta name="description" content="Digital portfolio of Kaviya M — Software / Application Developer" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-p6OZ4X9xg9q3x4+6qjfQe6G6y6GqFz6Vqj1k2z3s5b6Y1Z0V1G9dQm1sK8p2fJ0dQw6V5f1Q==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --muted:#9aa4b2;
+      --accent1:#7c3aed; /* purple */
+      --accent2:#06b6d4; /* teal */
+      --glass: rgba(255,255,255,0.04);
+      --radius:16px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#071022 0%, #07172a 50%);color:#e6eef6}
+    a{color:inherit}
+    .container{max-width:1100px;margin:36px auto;padding:24px}
+
+    header{display:flex;align-items:center;gap:18px}
+    .logo{display:flex;align-items:center;gap:12px}
+    .avatar{width:72px;height:72px;border-radius:14px;background:linear-gradient(135deg,var(--accent1),var(--accent2));display:flex;align-items:center;justify-content:center;font-weight:800;color:white;font-size:26px;box-shadow:0 6px 18px rgba(12,17,26,0.6)}
+    h1{margin:0;font-size:22px}
+    .sub{color:var(--muted);font-size:13px}
+
+    main{display:grid;grid-template-columns:1fr 340px;gap:24px;margin-top:24px}
+
+    /* left column */
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:20px;border-radius:var(--radius);box-shadow:0 6px 24px rgba(2,6,23,0.7);}
+    .hero{display:flex;flex-direction:column;gap:12px}
+    .hero h2{margin:0;font-size:20px}
+    .hero p{margin:0;color:var(--muted);line-height:1.5}
+
+    .section{margin-top:18px}
+    .section h3{margin:0 0 12px 0;font-size:16px}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .chip{background:var(--glass);padding:8px 10px;border-radius:999px;font-size:13px;color:var(--muted);border:1px solid rgba(255,255,255,0.03)}
+
+    .projects{display:grid;gap:12px}
+    .project{padding:12px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));border:1px solid rgba(255,255,255,0.03)}
+    .project h4{margin:0 0 6px 0}
+    .project p{margin:0;color:var(--muted);font-size:14px}
+    .project .meta{margin-top:8px;display:flex;gap:10px;align-items:center;font-size:13px;color:var(--muted)}
+
+    /* right column */
+    .profile{display:flex;flex-direction:column;gap:12px}
+    .contact a{display:flex;align-items:center;gap:10px;padding:10px;border-radius:12px;background:linear-gradient(90deg,rgba(255,255,255,0.01),rgba(255,255,255,0.00));border:1px solid rgba(255,255,255,0.03);text-decoration:none}
+    .contact a .fa{width:20px;text-align:center}
+
+    .resume{display:block;text-align:center;padding:12px;border-radius:12px;background:linear-gradient(90deg,var(--accent1),var(--accent2));color:white;text-decoration:none;font-weight:600}
+
+    footer{margin-top:26px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* responsiveness */
+    @media (max-width:900px){
+      main{grid-template-columns:1fr}
+      .avatar{width:64px;height:64px}
+      .container{padding:16px;margin:16px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="avatar">KM</div>
+        <div>
+          <h1>Kaviya M</h1>
+          <div class="sub">Software & Application Developer</div>
+        </div>
+      </div>
+      <div style="margin-left:auto;display:flex;gap:12px;align-items:center">
+        <a href="#contact" class="resume">Download Resume</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- LEFT -->
+      <div>
+        <section class="card hero">
+          <h2>Hi — I'm Kaviya 👋</h2>
+          <p>I build clean, usable applications and enjoy turning ideas into working software. I focus on full-stack development and have experience creating web applications, desktop utilities and small automation scripts. I value readability, maintainable code and a great user experience.</p>
+
+          <div style="display:flex;gap:10px;margin-top:12px">
+            <a class="chip" href="#projects"><i class="fa fa-briefcase"></i>&nbsp; Projects</a>
+            <a class="chip" href="#skills"><i class="fa fa-code"></i>&nbsp; Skills</a>
+            <a class="chip" href="#contact"><i class="fa fa-envelope"></i>&nbsp; Contact</a>
+          </div>
+        </section>
+
+        <section id="skills" class="card section">
+          <h3>Technical Skills</h3>
+          <div class="skills">
+            <div class="chip">C</div>
+            <div class="chip">C++</div>
+            <div class="chip">Java</div>
+            <div class="chip">Python</div>
+            <div class="chip">HTML</div>
+            <div class="chip">CSS</div>
+            <div class="chip">JavaScript</div>
+            <div class="chip">React</div>
+            <div class="chip">MySQL</div>
+            <div class="chip">MongoDB</div>
+            <div class="chip">Git & GitHub</div>
+            <div class="chip">SDLC</div>
+          </div>
+        </section>
+
+        <section id="projects" class="card section">
+          <h3>Projects</h3>
+          <div class="projects">
+            <article class="project">
+              <h4>Student Management System</h4>
+              <p>Web application for managing student records: attendance, grades, and basic reporting.</p>
+              <div class="meta"><span><i class="fa fa-tools"></i>&nbsp; Java, MySQL</span><span>•</span><span>Role: Developer</span></div>
+            </article>
+
+            <article class="project">
+              <h4>Weather App</h4>
+              <p>Desktop app that fetches and displays real-time weather using a public API; demonstrates API integration and UI design.</p>
+              <div class="meta"><span><i class="fa fa-cloud-sun"></i>&nbsp; Python, Tkinter</span><span>•</span><span>Role: Developer</span></div>
+            </article>
+
+            <article class="project">
+              <h4>Mini E-Commerce Site</h4>
+              <p>Small front-end site showcasing product listings and a simple cart flow; great for demonstrating HTML/CSS/JS skills.</p>
+              <div class="meta"><span><i class="fa fa-shopping-cart"></i>&nbsp; HTML, CSS, JavaScript</span><span>•</span><span>Role: Front-end</span></div>
+            </article>
+
+          </div>
+        </section>
+
+        <section class="card section">
+          <h3>Education</h3>
+          <p style="margin:0">Bachelor of Computer Applications (BCA) — [Your College], [Year]</p>
+          <p style="color:var(--muted);margin-top:8px">Relevant coursework: Programming, Web Development, Database Management, Software Engineering, Statistical Methods & Its Applications.</p>
+        </section>
+
+      </div>
+
+      <!-- RIGHT -->
+      <aside class="profile">
+        <div class="card">
+          <h3>Contact</h3>
+          <div class="contact">
+            <a href="mailto:your.email@example.com"><i class="fa fa-envelope"></i> your.email@example.com</a>
+            <a href="tel:+911234567890"><i class="fa fa-phone"></i> +91 12345 67890</a>
+            <a href="https://github.com/yourusername" target="_blank" rel="noopener"><i class="fa fa-github"></i> github.com/yourusername</a>
+            <a href="https://linkedin.com/in/yourname" target="_blank" rel="noopener"><i class="fa fa-linkedin"></i> linkedin.com/in/yourname</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Quick Facts</h3>
+          <ul style="margin:0;padding-left:18px;color:var(--muted)">
+            <li>Location: India</li>
+            <li>Looking for internships / freelance projects</li>
+            <li>Available: Part-time / Full-time</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Get in touch</h3>
+          <p style="color:var(--muted);margin:0 0 10px 0">Prefer email? Send me a message and I'll reply within a few days.</p>
+          <a class="resume" href="mailto:your.email@example.com?subject=Hello%20Kaviya%20—%20Portfolio%20Inquiry">Email Kaviya</a>
+        </div>
+
+        <footer>
+          © <span id="year"></span> Kaviya M • Built with ❤️
+        </footer>
+      </aside>
+
+    </main>
+  </div>
+
+  <script>
+    // small niceties
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', (e)=>{
+        e.preventDefault();
+        const t = document.querySelector(a.getAttribute('href'));
+        if(t) t.scrollIntoView({behavior:'smooth', block:'start'});
+      })
+    })
+  </script>
+</body>
+</html>
